@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://github.com/javanoo6?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
   <a href="https://github.com/javanoo6/intellij-code-formatter"><img src="https://img.shields.io/badge/intellij--code--formatter-passion_project-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="intellij-code-formatter passion project"></a>
+  <a href="https://github.com/javanoo6/persist-toggle.nvim"><img src="https://img.shields.io/badge/persist--toggle.nvim-Neovim_tool-57A143?style=for-the-badge&logo=neovim&logoColor=white" alt="persist-toggle.nvim Neovim tool"></a>
   <a href="https://github.com/eclipse-jdtls/eclipse.jdt.ls/pull/3871"><img src="https://img.shields.io/badge/Eclipse_JDT_LS-merged-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white" alt="Eclipse JDT LS merged PR"></a>
   <a href="https://github.com/DNLHC/glance.nvim/pull/99"><img src="https://img.shields.io/badge/glance.nvim-merged-57A143?style=for-the-badge&logo=neovim&logoColor=white" alt="glance.nvim merged PR"></a>
 </p>
@@ -26,6 +27,12 @@
 
 It comes from a simple itch: Java formatting should be fast, scriptable, and close to the formatter developers already trust inside the IDE. The project focuses on turning that workflow into something usable from automation, editors, and terminal-heavy setups.
 
+### Neovim tooling
+
+**[persist-toggle.nvim](https://github.com/javanoo6/persist-toggle.nvim)** is a persistent toggle state registry for Neovim.
+
+It is nice to have because editor toggles often look simple until they need to survive restarts, project switches, and custom workflows. A small registry makes those states predictable and reusable, which is exactly the kind of plugin glue that keeps a Neovim setup clean instead of turning into scattered one-off globals.
+
 ### Open source
 
 | Project | Contribution |
@@ -44,6 +51,7 @@ It comes from a simple itch: Java formatting should be fast, scriptable, and clo
 | Repository | Why it is interesting |
 | --- | --- |
 | [nvim](https://github.com/javanoo6/nvim) | Personal Neovim setup and editor workflow |
+| [persist-toggle.nvim](https://github.com/javanoo6/persist-toggle.nvim) | Persistent toggle state registry for Neovim |
 | [llama-swap](https://github.com/javanoo6/llama-swap) | Local model swapping for OpenAI/Anthropic-compatible servers |
 | [goonerblock](https://github.com/javanoo6/goonerblock) | JavaScript side project |
 
