@@ -37,8 +37,10 @@ It is nice to have because editor toggles often look simple until they need to s
 
 | Project | Contribution |
 | --- | --- |
+| [omacom/linux-aurora](https://github.com/omacom/linux-aurora/pull/366) | Added a firmware identity for the M3 Pro MacBook Pro GPU |
 | [eclipse-jdtls/eclipse.jdt.ls](https://github.com/eclipse-jdtls/eclipse.jdt.ls/pull/3871) | Added enum type declaration snippet completion |
 | [DNLHC/glance.nvim](https://github.com/DNLHC/glance.nvim/pull/99) | Fixed a crash when `fs_read` returns `nil` for LSP file locations |
+| [rockerBOO/awesome-neovim](https://github.com/rockerBOO/awesome-neovim) | Added [intellij-formatter.nvim](https://github.com/rockerBOO/awesome-neovim/pull/2588) and [persist-toggle.nvim](https://github.com/rockerBOO/awesome-neovim/pull/2507) to the plugin list |
 
 ### Current stack
 
