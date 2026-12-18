@@ -18,35 +18,9 @@
 ### `// featured projects`
 
 <p align="center">
-  <a href="https://github.com/javanoo6/intellij-code-formatter">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-intellij-code-formatter-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-intellij-code-formatter-light.svg">
-      <img alt="intellij-code-formatter" src="./assets/card-intellij-code-formatter-dark.svg" width="49%">
-    </picture>
-  </a>
-  <a href="https://github.com/javanoo6/intellij-formatter.nvim">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-intellij-formatter-nvim-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-intellij-formatter-nvim-light.svg">
-      <img alt="intellij-formatter.nvim" src="./assets/card-intellij-formatter-nvim-dark.svg" width="49%">
-    </picture>
-  </a>
+  <a href="https://github.com/javanoo6/intellij-code-formatter"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-intellij-code-formatter-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-intellij-code-formatter-light.svg"><img alt="intellij-code-formatter" src="./assets/card-intellij-code-formatter-dark.svg" width="49%"></picture></a>&nbsp;<a href="https://github.com/javanoo6/intellij-formatter.nvim"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-intellij-formatter-nvim-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-intellij-formatter-nvim-light.svg"><img alt="intellij-formatter.nvim" src="./assets/card-intellij-formatter-nvim-dark.svg" width="49%"></picture></a>
   <br>
-  <a href="https://github.com/javanoo6/persist-toggle.nvim">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-persist-toggle-nvim-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-persist-toggle-nvim-light.svg">
-      <img alt="persist-toggle.nvim" src="./assets/card-persist-toggle-nvim-dark.svg" width="49%">
-    </picture>
-  </a>
-  <a href="https://github.com/javanoo6/mx-master-3s-gestures">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-mx-master-3s-gestures-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-mx-master-3s-gestures-light.svg">
-      <img alt="mx-master-3s-gestures" src="./assets/card-mx-master-3s-gestures-dark.svg" width="49%">
-    </picture>
-  </a>
+  <a href="https://github.com/javanoo6/persist-toggle.nvim"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-persist-toggle-nvim-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-persist-toggle-nvim-light.svg"><img alt="persist-toggle.nvim" src="./assets/card-persist-toggle-nvim-dark.svg" width="49%"></picture></a>&nbsp;<a href="https://github.com/javanoo6/mx-master-3s-gestures"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-mx-master-3s-gestures-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-mx-master-3s-gestures-light.svg"><img alt="mx-master-3s-gestures" src="./assets/card-mx-master-3s-gestures-dark.svg" width="49%"></picture></a>
 </p>
 
 ### `// open source`
@@ -62,9 +36,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,kubernetes,linux,bash,git,neovim,lua,go,js&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,kubernetes,linux,bash,git,neovim,lua,go,js&theme=light">
-    <img alt="Java, Spring, Hibernate, PostgreSQL, Kubernetes, Linux, Bash, Git, Neovim, Lua, Go, JavaScript" src="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,kubernetes,linux,bash,git,neovim,lua,go,js&theme=dark">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/toolbox-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/toolbox-light.svg">
+    <img alt="Toolbox — Java, Spring, Hibernate, PostgreSQL, Neovim, Lua, Eclipse JDT LS, IntelliJ IDEA, Linux, Kubernetes, Bash, Git, Go, JavaScript, Kotlin" src="./assets/toolbox-dark.svg" width="100%">
   </picture>
 </p>
 
