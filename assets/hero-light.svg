@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="314" viewBox="0 0 860 314" fill="none">
+  <defs>
+    <clipPath id="win-clip">
+      <rect x="0.5" y="0.5" width="859" height="313" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#win-clip)">
+    <!-- Window Background -->
+    <rect x="0" y="0" width="860" height="314" fill="#f6f8fa"/>
+
+    <!-- Top Tabline -->
+    <rect x="0" y="0" width="860" height="36" fill="#eaeef2"/>
+    <line x1="0" y1="36" x2="860" y2="36" stroke="#d0d7de" stroke-width="1"/>
+
+    <!-- Window Dots -->
+    <circle cx="20" cy="18" r="5" fill="#cf222e" opacity="0.85"/>
+    <circle cx="37" cy="18" r="5" fill="#bf8700" opacity="0.85"/>
+    <circle cx="54" cy="18" r="5" fill="#1a7f37" opacity="0.85"/>
+
+    <!-- Active Tab: profile.lua -->
+    <rect x="76" y="0" width="136" height="36" fill="#ffffff"/>
+    <rect x="76" y="0" width="136" height="2" fill="#0969da"/>
+    <line x1="76" y1="0" x2="76" y2="36" stroke="#d0d7de" stroke-width="1"/>
+    <line x1="212" y1="0" x2="212" y2="36" stroke="#d0d7de" stroke-width="1"/>
+    <circle cx="93" cy="18" r="3.5" fill="#0969da"/>
+    <text x="104" y="22.5" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#24292f">profile.lua</text>
+
+    <!-- Inactive Tab: init.lua -->
+    <circle cx="230" cy="18" r="3.5" fill="#8c959f"/>
+    <text x="241" y="22.5" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#6e7781">init.lua</text>
+
+    <!-- Right Tabline Info -->
+    <text x="842" y="22.5" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#6e7781">NVIM v0.11  ·  ~/javanoo6</text>
+
+    <!-- Subtle Gutter Separator -->
+    <line x1="45" y1="36" x2="45" y2="262" stroke="#dfe5ec" stroke-width="1"/>
+
+    <!-- Code Buffer -->
+  <text x="36" y="66" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#8c959f">1</text>
+  <text x="54" y="66" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve"><tspan fill="#6e7781">-- Nikita Konkov (@javanoo6)</tspan></text>
+  <text x="36" y="88" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#8c959f">2</text>
+  <text x="54" y="88" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve"><tspan fill="#8250df">return</tspan><tspan fill="#24292f"> {</tspan></text>
+  <text x="36" y="110" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#8c959f">3</text>
+  <text x="54" y="110" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve"><tspan fill="#0550ae">  role</tspan><tspan fill="#24292f">    = </tspan><tspan fill="#1a7f37">"Java Backend Engineer &amp; Tooling Builder"</tspan><tspan fill="#24292f">,</tspan></text>
+  <text x="36" y="132" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#8c959f">4</text>
+  <text x="54" y="132" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve"><tspan fill="#0550ae">  vibe</tspan><tspan fill="#24292f">    = </tspan><tspan fill="#1a7f37">"nvim enjoyer · java factory factory · k8s incidents"</tspan><tspan fill="#24292f">,</tspan></text>
+  <text x="36" y="154" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#8c959f">5</text>
+  <text x="54" y="154" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve"><tspan fill="#0550ae">  focus</tspan><tspan fill="#24292f">   = { </tspan><tspan fill="#1a7f37">"Java / Spring"</tspan><tspan fill="#24292f">, </tspan><tspan fill="#1a7f37">"JDT LS &amp; Formatting"</tspan><tspan fill="#24292f">, </tspan><tspan fill="#1a7f37">"Neovim / Lua"</tspan><tspan fill="#24292f"> },</tspan></text>
+  <text x="36" y="176" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#8c959f">6</text>
+  <text x="54" y="176" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve"><tspan fill="#0550ae">  runtime</tspan><tspan fill="#24292f"> = { </tspan><tspan fill="#1a7f37">"Linux"</tspan><tspan fill="#24292f">, </tspan><tspan fill="#1a7f37">"Kubernetes"</tspan><tspan fill="#24292f">, </tspan><tspan fill="#1a7f37">"PostgreSQL"</tspan><tspan fill="#24292f">, </tspan><tspan fill="#1a7f37">"Go"</tspan><tspan fill="#24292f"> },</tspan></text>
+  <text x="36" y="198" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#8c959f">7</text>
+  <text x="54" y="198" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve"><tspan fill="#0550ae">  oss</tspan><tspan fill="#24292f">     = { </tspan><tspan fill="#1a7f37">"eclipse.jdt.ls"</tspan><tspan fill="#24292f">, </tspan><tspan fill="#1a7f37">"glance.nvim"</tspan><tspan fill="#24292f">, </tspan><tspan fill="#1a7f37">"linux-aurora"</tspan><tspan fill="#24292f">, </tspan><tspan fill="#1a7f37">"awesome-neovim"</tspan><tspan fill="#24292f"> },</tspan></text>
+  <text x="36" y="220" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#8c959f">8</text>
+  <text x="54" y="220" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve"><tspan fill="#0550ae">  status</tspan><tspan fill="#24292f">  = </tspan><tspan fill="#1a7f37">"building sharp terminal workflows"</tspan><tspan fill="#24292f">,</tspan></text>
+  <rect x="1" y="227" width="858" height="22" fill="#eef2f6"/>
+  <text x="36" y="242" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#bc4c00">9</text>
+  <text x="54" y="242" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve"><tspan fill="#24292f">}</tspan></text>
+  <rect x="65" y="229" width="8.5" height="16" rx="1.5" fill="#0969da" opacity="0.9">
+    <animate attributeName="opacity" values="0.95;0.95;0.1;0.1" keyTimes="0;0.5;0.55;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+
+    <!-- Lualine Statusbar -->
+    <rect x="0" y="262" width="860" height="26" fill="#eaeef2"/>
+    <line x1="0" y1="262" x2="860" y2="262" stroke="#d0d7de" stroke-width="1"/>
+
+    <!-- Left Mode Pill -->
+    <rect x="0" y="262" width="76" height="26" fill="#0969da"/>
+    <text x="38" y="279.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#ffffff">NORMAL</text>
+
+    <!-- Git Branch Segment -->
+    <rect x="76" y="262" width="74" height="26" fill="#dce2eb"/>
+    <text x="113" y="279.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#8250df">⎇ main</text>
+
+    <!-- Buffer Name -->
+    <text x="164" y="279.5" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#57606a">profile.lua</text>
+
+    <!-- Right Status Segments -->
+    <text x="644" y="279.5" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#1a7f37">● LSP: lua_ls</text>
+    <rect x="660" y="262" width="122" height="26" fill="#dce2eb"/>
+    <text x="721" y="279.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#57606a">utf-8 │ lua</text>
+    <rect x="782" y="262" width="78" height="26" fill="#0969da"/>
+    <text x="821" y="279.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#ffffff">9:2  Bot</text>
+
+    <!-- Command Line -->
+    <rect x="0" y="288" width="860" height="26" fill="#eaeef2"/>
+    <text x="14" y="305" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#57606a">:checkhealth javanoo6</text>
+    <text x="844" y="305" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#1a7f37">OK all systems nominal</text>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="0.5" y="0.5" width="859" height="313" rx="12" stroke="#d0d7de" stroke-width="1"/>
+</svg>

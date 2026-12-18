@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="416" height="146" viewBox="0 0 416 146" fill="none">
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="0.5" y="0.5" width="415" height="145" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="416" height="146" fill="#f6f8fa"/>
+    <!-- Top Accent Line -->
+    <rect x="0" y="0" width="416" height="2.5" fill="#1a7f37" opacity="0.9"/>
+  </g>
+
+  <!-- Card Border -->
+  <rect x="0.5" y="0.5" width="415" height="145" rx="10" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- Language Dot + Repo Title -->
+  <circle cx="25" cy="30" r="4.5" fill="#1a7f37"/>
+  <text x="38" y="34.5" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" fill="#24292f">mx-master-3s-gestures</text>
+
+  <!-- Badge Pill -->
+  <rect x="292" y="19" width="106" height="21" rx="10.5" fill="#ddf4ff" stroke="#b6e3ff" stroke-width="1"/>
+  <text x="345.0" y="33" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#0969da">linux tooling</text>
+
+  <!-- Description -->
+  <text x="20" y="65" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#57606a">MX Master 3S gestures for Linux with logiops</text>
+  <text x="20" y="85" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#57606a">configuration and Debian/Ubuntu installer.</text>
+
+  <!-- Tag Pills -->
+  <rect x="20" y="106" width="52" height="22" rx="6" fill="#eef2f6" stroke="#d0d7de" stroke-width="1"/>
+  <text x="46.0" y="120.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#424a53">Linux</text>
+  <rect x="80" y="106" width="52" height="22" rx="6" fill="#eef2f6" stroke="#d0d7de" stroke-width="1"/>
+  <text x="106.0" y="120.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#424a53">Shell</text>
+  <rect x="140" y="106" width="66" height="22" rx="6" fill="#eef2f6" stroke="#d0d7de" stroke-width="1"/>
+  <text x="173.0" y="120.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#424a53">logiops</text>
+
+  <!-- Subtle Arrow -->
+  <text x="396" y="121" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" fill="#6e7781">↗</text>
+</svg>

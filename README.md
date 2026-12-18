@@ -1,69 +1,83 @@
-<h1 align="center">Nikita Konkov</h1>
-
 <p align="center">
-  Java backend developer who likes language tooling, developer experience, and sharp terminal workflows.
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+    <img alt="Nikita Konkov — Neovim profile buffer" src="./assets/hero-dark.svg" width="100%">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/javanoo6?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
-  <a href="https://github.com/javanoo6/intellij-code-formatter"><img src="https://img.shields.io/badge/intellij--code--formatter-passion_project-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="intellij-code-formatter passion project"></a>
-  <a href="https://github.com/javanoo6/persist-toggle.nvim"><img src="https://img.shields.io/badge/persist--toggle.nvim-Neovim_tool-57A143?style=for-the-badge&logo=neovim&logoColor=white" alt="persist-toggle.nvim Neovim tool"></a>
-  <a href="https://github.com/eclipse-jdtls/eclipse.jdt.ls/pull/3871"><img src="https://img.shields.io/badge/Eclipse_JDT_LS-merged-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white" alt="Eclipse JDT LS merged PR"></a>
-  <a href="https://github.com/DNLHC/glance.nvim/pull/99"><img src="https://img.shields.io/badge/glance.nvim-merged-57A143?style=for-the-badge&logo=neovim&logoColor=white" alt="glance.nvim merged PR"></a>
+  <a href="https://github.com/javanoo6?tab=repositories"><img src="https://img.shields.io/badge/repositories-161b26?style=flat-square&logo=github&logoColor=c0caf5" alt="Repositories"></a>
+  <a href="https://github.com/javanoo6/nvim"><img src="https://img.shields.io/badge/nvim_config-161b26?style=flat-square&logo=neovim&logoColor=9ece6a" alt="Neovim config"></a>
+  <a href="https://github.com/javanoo6/intellij-code-formatter"><img src="https://img.shields.io/badge/intellij--code--formatter-161b26?style=flat-square&logo=intellijidea&logoColor=ff9e64" alt="intellij-code-formatter"></a>
+  <a href="https://github.com/eclipse-jdtls/eclipse.jdt.ls/pull/3871"><img src="https://img.shields.io/badge/eclipse.jdt.ls-merged-161b26?style=flat-square&logo=eclipseide&logoColor=bb9af7" alt="Eclipse JDT LS PR"></a>
 </p>
 
 ---
 
-### What I work on
+### `// featured projects`
 
-- Backend systems in Java, Spring, Hibernate, SQL, and service-oriented codebases.
-- Developer tooling around Java language servers, formatting, editors, and local automation.
-- Neovim/Lua workflows for fast navigation, LSP ergonomics, and terminal-first development.
-- Practical Go/JavaScript side projects when the tool shape fits the job.
-
-### Passion project
-
-**[intellij-code-formatter](https://github.com/javanoo6/intellij-code-formatter)** is my headless daemonized IntelliJ IDEA code formatter.
-
-It comes from a simple itch: Java formatting should be fast, scriptable, and close to the formatter developers already trust inside the IDE. The project focuses on turning that workflow into something usable from automation, editors, and terminal-heavy setups.
-
-### Neovim tooling
-
-**[persist-toggle.nvim](https://github.com/javanoo6/persist-toggle.nvim)** is a persistent toggle state registry for Neovim.
-
-It is nice to have because editor toggles often look simple until they need to survive restarts, project switches, and custom workflows. A small registry makes those states predictable and reusable, which is exactly the kind of plugin glue that keeps a Neovim setup clean instead of turning into scattered one-off globals.
-
-### Open source
-
-| Project | Contribution |
-| --- | --- |
-| [omacom/linux-aurora](https://github.com/omacom/linux-aurora/pull/366) | Added a firmware identity for the M3 Pro MacBook Pro GPU |
-| [eclipse-jdtls/eclipse.jdt.ls](https://github.com/eclipse-jdtls/eclipse.jdt.ls/pull/3871) | Added enum type declaration snippet completion |
-| [DNLHC/glance.nvim](https://github.com/DNLHC/glance.nvim/pull/99) | Fixed a crash when `fs_read` returns `nil` for LSP file locations |
-| [rockerBOO/awesome-neovim](https://github.com/rockerBOO/awesome-neovim) | Added [intellij-formatter.nvim](https://github.com/rockerBOO/awesome-neovim/pull/2588) and [persist-toggle.nvim](https://github.com/rockerBOO/awesome-neovim/pull/2507) to the plugin list |
-
-### Current stack
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,linux,bash,git,github,neovim,lua,go,js" alt="Java, Spring, Hibernate, PostgreSQL, Linux, Bash, Git, GitHub, Neovim, Lua, Go, JavaScript">
+<p align="center">
+  <a href="https://github.com/javanoo6/intellij-code-formatter">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-intellij-code-formatter-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-intellij-code-formatter-light.svg">
+      <img alt="intellij-code-formatter" src="./assets/card-intellij-code-formatter-dark.svg" width="49%">
+    </picture>
+  </a>
+  <a href="https://github.com/javanoo6/intellij-formatter.nvim">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-intellij-formatter-nvim-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-intellij-formatter-nvim-light.svg">
+      <img alt="intellij-formatter.nvim" src="./assets/card-intellij-formatter-nvim-dark.svg" width="49%">
+    </picture>
+  </a>
+  <br>
+  <a href="https://github.com/javanoo6/persist-toggle.nvim">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-persist-toggle-nvim-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-persist-toggle-nvim-light.svg">
+      <img alt="persist-toggle.nvim" src="./assets/card-persist-toggle-nvim-dark.svg" width="49%">
+    </picture>
+  </a>
+  <a href="https://github.com/javanoo6/mx-master-3s-gestures">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-mx-master-3s-gestures-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-mx-master-3s-gestures-light.svg">
+      <img alt="mx-master-3s-gestures" src="./assets/card-mx-master-3s-gestures-dark.svg" width="49%">
+    </picture>
+  </a>
 </p>
 
-### Featured repositories
+### `// open source`
 
-| Repository | Why it is interesting |
-| --- | --- |
-| [nvim](https://github.com/javanoo6/nvim) | Personal Neovim setup and editor workflow |
-| [persist-toggle.nvim](https://github.com/javanoo6/persist-toggle.nvim) | Persistent toggle state registry for Neovim |
-| [llama-swap](https://github.com/javanoo6/llama-swap) | Local model swapping for OpenAI/Anthropic-compatible servers |
-| [goonerblock](https://github.com/javanoo6/goonerblock) | JavaScript side project |
+| Project | Contribution | PR |
+| :--- | :--- | :---: |
+| [`omacom/linux-aurora`](https://github.com/omacom/linux-aurora) | Pinned J514S cd05 firmware identity for the M3 Pro MacBook Pro GPU | [`#366`](https://github.com/omacom/linux-aurora/pull/366) |
+| [`eclipse-jdtls/eclipse.jdt.ls`](https://github.com/eclipse-jdtls/eclipse.jdt.ls) | Added enum type declaration snippet completion | [`#3871`](https://github.com/eclipse-jdtls/eclipse.jdt.ls/pull/3871) |
+| [`DNLHC/glance.nvim`](https://github.com/DNLHC/glance.nvim) | Fixed crash when `fs_read` returns `nil` for LSP file locations | [`#99`](https://github.com/DNLHC/glance.nvim/pull/99) |
+| [`rockerBOO/awesome-neovim`](https://github.com/rockerBOO/awesome-neovim) | Listed `intellij-formatter.nvim` and `persist-toggle.nvim` | [`#2588`](https://github.com/rockerBOO/awesome-neovim/pull/2588) · [`#2507`](https://github.com/rockerBOO/awesome-neovim/pull/2507) |
 
-### Profile signal
+### `// toolbox`
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=javanoo6&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=javanoo6&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Most used languages">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,kubernetes,linux,bash,git,neovim,lua,go,js&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,kubernetes,linux,bash,git,neovim,lua,go,js&theme=light">
+    <img alt="Java, Spring, Hibernate, PostgreSQL, Kubernetes, Linux, Bash, Git, Neovim, Lua, Go, JavaScript" src="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,kubernetes,linux,bash,git,neovim,lua,go,js&theme=dark">
+  </picture>
 </p>
 
-<p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=javanoo6&theme=github-compact&hide_border=true&area=true" alt="Contribution activity graph">
+<p align="center">
+  <sub>Daily driver dotfiles &amp; LSP/JDTLS setup → <a href="https://github.com/javanoo6/nvim"><code>javanoo6/nvim</code></a></sub>
+</p>
+
+### `// activity`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/javanoo6/javanoo6/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/javanoo6/javanoo6/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/javanoo6/javanoo6/output/github-contribution-grid-snake-dark.svg" width="100%">
+  </picture>
 </p>
